@@ -1,0 +1,11 @@
+Acest folder conține informații din Open Food Facts, Open Beauty Facts și Open Pet Food Facts
+(https://world.openfoodfacts.org, https://world.openbeautyfacts.org, https://world.openpetfoodfacts.org),
+modificate de Nisaba: nume curățate, categorii, corecturi.
+
+Baza este disponibilă sub Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Conținutul individual este sub Database Contents License (DbCL) 1.0: https://opendatacommons.org/licenses/dbcl/1-0/
+
+Datele sunt oferite ca atare și pot conține greșeli.
+
+This folder contains information from Open Food Facts, Open Beauty Facts and Open Pet Food Facts, modified by Nisaba.
+It is made available under the Open Database License (ODbL) 1.0. The data is provided as is and may contain errors.
